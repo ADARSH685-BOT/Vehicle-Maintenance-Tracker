@@ -1,1 +1,32 @@
-﻿# Vehicle Maintenance Tracker\n\nA frontend-only React app for tracking vehicles, fuel logs, and service records. Uses localStorage for persistent data and a responsive dashboard UI.\n\n## Features\n\n- Add and manage vehicles\n- Track fuel entries (date, cost, liters, km)\n- Track service records\n- Calculate mileage automatically\n- Dashboard stats (fuel cost, mileage, services)\n- Responsive layout and clean UI\n\n## Tech Stack\n\n- React.js\n- Tailwind CSS\n- Vite\n- localStorage (browser storage)\n\n## How to Run\n\n1. npm install\n2. npm run dev\n3. Open the URL shown in terminal (usually http://localhost:5173 or http://localhost:5174)\n\n## Future Improvements\n\n- Add editing and filtering for entries\n- Add export/import CSV\n- Add mobile-specific navigation
+﻿# 🚘 Vehicle Maintenance Tracker
+
+A simple frontend-only React app to track vehicles, fuel logs, and service records.  
+Uses localStorage for persistent data and provides a clean, responsive dashboard UI.
+
+---
+
+## ✨ Features
+
+- 🚗 Add and manage vehicles  
+- ⛽ Track fuel entries (date, cost, liters, km)  
+- 🔧 Track service records  
+- 📊 Automatic mileage calculation  
+- 📈 Dashboard stats (fuel cost, mileage, services)  
+- 🎨 Clean and responsive UI  
+
+---
+
+## 🛠 Tech Stack
+
+- React.js  
+- Tailwind CSS  
+- Vite  
+- localStorage (browser storage)  
+
+---
+
+## 🚀 How to Run
+
+```bash
+npm install
+npm run dev
